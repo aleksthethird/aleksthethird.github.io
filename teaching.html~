@@ -1,0 +1,98 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+
+<head>
+  <title>more questions than answers</title>
+  <meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+
+  <!-- **** Layout Stylesheet **** -->
+  <link rel="stylesheet" type="text/css" href="style/style104_left.css" />
+
+  <!-- **** Colour Scheme Stylesheet **** -->
+  <link rel="stylesheet" type="text/css" href="style/colour2.css" />
+
+</head>
+
+<body>
+  <div id="main">
+    <div id="links">
+      <!-- **** INSERT LINKS HERE **** -->
+    </div>
+    <div id="logo"><h1>more questions than answers</h1></div>
+    <div id="content">
+      <div id="column1">
+        <div id="menu">
+          <h1>navigate</h1>
+          <ul>
+            <li><a href="index.html">home</a></li>
+            <li><a href="research.html">research</a></li>
+            <li><a href="pub.html">papers</a></li>
+            <li><a id="selected" href="teaching.html">teaching</a></li>
+	    <li><a href="books.html">writing</a></li>
+	    <li><a href="contact.html">contact</a></li>
+            <li><a href="links.html">bookmarks</a></li>
+	    <li><a href="sonyc.html">SONYC</a></li>
+	    <li><a href="http://www.dias.ie">DIAS</a></li>
+          </ul>
+        </div>
+        <div class="sidebaritem">
+          <h1>contact</h1>
+          <!-- **** INSERT OTHER INFORMATION HERE **** -->
+          <p>
+            Aleks Scholz<br>
+	    aleks@cp.dias.ie<br>
+          </p>
+        </div>
+      </div>
+      <div id="column2">
+        <h1>teaching</h1>
+        <!-- **** INSERT PAGE CONTENT HERE **** -->
+
+
+<h2>Useful documents for grad students</h2>
+
+<ul>
+<li><a href="http://arxiv.org/abs/1008.4686">Data analysis recipes: Fitting a model to data</a> 
+(D. W. Hogg, J. Bovy, D. Lang)
+<li><a href="http://arxiv.org/abs/1009.2755">Error estimation in astronomy: A guide</a> (R. Andrae)
+<li><a href="http://arxiv.org/abs/1010.5270">Astronomical spectroscopy</a> (P. Massey)
+<li><a href="http://iraf.noao.edu/docs/recommend.html">Recommended documentation for IRAF</a> (NOAO)
+<li><a href="http://www.eso.org/sci/data-processing/software/esomidas//doc/index.html">ESO-MIDAS Documentation</a> (ESO)
+<li><a href="http://astrobites.com/2011/11/26/your-gateway-to-the-bayesian-realm/">Intro to Bayesian statistics</a> (Benjamin Nielsen)
+<li><a href="http://arxiv.org/abs/0803.4089">Bayesian statistics in astronomy</a> (Roberto Trotta)
+<li><a href="http://www.pas.rochester.edu/~emamajek/stats.html">Collection of statistics papers</a> (Eric Mamajek)
+</ul>
+
+<br>
+
+<H2>The Physical Universe</H2>
+Spring 2007-9 (University of St. Andrews): Stars 1-5; Galaxies & Cosmology 1-3<br>
+
+<br>
+
+<H2>Contemporary Astrophysics</h2>
+Fall 2007, 2008 (University of St. Andrews): Variability as a tool in stellar astrophysics<br>
+
+
+Lecture 1: <a href="var/var14.pdf">Lecture 1</a><br>
+Lecture 2: <a href="var/var24.pdf">Lecture 2</a><br>
+Lecture 3: <a href="var/var34.pdf">Lecture 3</a><br>
+Lecture 4: <a href="var/var44.pdf">Lecture 4</a><br>
+Lecture 5: <a href="var/var54.pdf">Lecture 5</a><br>
+Lecture 6: <a href="var/var64.pdf">Lecture 6</a><br>
+Lecture 7: <a href="var/var74.pdf">Lecture 7</a><br>
+Lecture 8: <a href="var/var84.pdf">Lecture 8</a><br>
+Tutorial: <a href="var/tutq.pdf">Questions</a>, <a href="var/tuts.pdf">Solutions</a><br>
+	
+Animations of pulsating stars in various modes (external link):
+<a href="http://www.physics.usyd.edu.au/~bedding/animations/visual.html">see here</a><br>	
+Assessment for SUPA Grad Students: <a href=http://star-www.st-and.ac.uk/~ch80/SUPAGradStudAssGuide.html>see here</a><br>
+	
+      </div>
+    </div>
+    <div id="footer">
+      &copy; 2008 Aleks Scholz | <a href="http://validator.w3.org/check?uri=referer">XHTML 1.1</a> | <a href="http://jigsaw.w3.org/css-validator/check/referer">CSS</a> | <a href="http://www.dcarter.co.uk">design by dcarter</a>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,553 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+
+<head>
+  <title>more questions than answers</title>
+  <meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+
+  <!-- **** Layout Stylesheet **** -->
+  <link rel="stylesheet" type="text/css" href="style/style104_left.css" />
+
+  <!-- **** Colour Scheme Stylesheet **** -->
+  <link rel="stylesheet" type="text/css" href="style/colour2.css" />
+
+</head>
+
+<body>
+  <div id="main">
+    <div id="links">
+      <!-- **** INSERT LINKS HERE **** -->
+    </div>
+    <div id="logo"><h1>more questions than answers</h1></div>
+    <div id="content">
+      <div id="column1">
+       <div id="menu">
+          <h1>navigate</h1>
+          <ul>
+            <li><a href="index.html">home</a></li>
+            <li><a href="research.html">research</a></li>
+            <li><a id="selected" href="pub.html">papers</a></li>
+            <li><a href="teaching.html">teaching</a></li>
+	    <li><a href="books.html">writing</a></li>
+	    <li><a href="contact.html">contact</a></li>
+            <li><a href="links.html">bookmarks</a></li>
+	    <li><a href="sonyc.html">SONYC</a></li>
+          </ul>
+        </div>
+        <div class="sidebaritem">
+          <h1>contact</h1>
+          <!-- **** INSERT OTHER INFORMATION HERE **** -->
+          <p>
+            Aleks Scholz<br>
+	    as110 at<br> st-andrews.ac.uk<br>
+          </p>
+        </div> 
+      </div>
+      <div id="column2">
+        <h1>papers</h1>
+        <!-- **** INSERT PAGE CONTENT HERE **** -->
+	
+<A HREF="http://arxiv.org/find/astro-ph/1/au:+OR+OR+Scholz_Alexander+Scholz_Aleks+Scholz_A/0/1/0/all/0/1">astro-ph query</a>
+<br><br>
+<H2>Refereed journals</H2>
+
+<br>
+
+Papers by PhD students
+<ol>
+<li>Dawson, P., <b>Scholz, A.</b>, Ray, T., Marsh, K. A., Wood, K., Natta, A., Padgett, D., Ressler, M. E.: <br>
+<i>New brown dwarf disks in Upper Scorpius observed with WISE</i><br>
+Monthly Notices of the Royal Astronomical Society, 2013, 429, 903,
+<A HREF="http://arxiv.org/abs/1211.4484">astro-ph/1211.4484</A>
+
+<li>Costigan, G., <b>Scholz, A.</b>, Stelzer, B., Ray, T., Vink, J. S., Mohanty, S.:<br>
+<i>LAMP: The Long-term Accretion Monitoring Program of T Tauri stars in Chamaeleon-I</i><Br>
+Monthly Notices of the Royal Astronomical Society, 2012, 427, 1344,
+<A HREF="http://arxiv.org/abs/1209.0462">astro-ph/1209.0462</A>
+
+<li>Dawson, P., <b>Scholz, A.</b>, Ray, T.: <br>
+<i>New brown dwarfs in the south part of the Upper Scorpius Association</i><br>
+Monthly Notices of the Royal Astronomical Society, 2011, 418, 1231,
+<A HREF="http://arxiv.org/abs/1108.1309">astro-ph/1108.1309</A>
+</ol>
+
+SONYC - Substellar objects in nearby young clusters
+<oL>
+<li><b>Scholz, A.</b>, Jayawardhana, R., Muzic, K., Geers, V., Tamura, M., Tanaka, I.:<br>
+<i>Substellar Objects in Nearby Young Clusters (SONYC) VI: The planetary-mass domain of NGC1333</i><br>
+Astrophysical Journal, 2012, 756, 24 <A HREF="http://arxiv.org/abs/1207.1449">astro-ph/1207.1449</A>
+
+<li>Muzic, K., <b>Scholz, A.</b>, Geers, V., Jayawardhana, R., Tamura, M.:<br>
+<i>Substellar Objects in Nearby Young Clusters (SONYC) V: New brown dwarfs in rho Ophiuchi</i><br>
+Astrophysical Journal, 2012, 744, 134, <A HREF="http://arxiv.org/abs/1110.1640">astro-ph/1110.1640</A>
+
+<li><b>Scholz, A.</b>, Muzic, K., Geers, V., Bonavita, M., Jayawardhana, R., Tamura, M.:<br>
+<i>Substellar Objects in Nearby Young Clusters (SONYC) IV: A census of very low mass objects in NGC1333</i><br>
+Astrophysical Journal, 2012, 744, 6, <A HREF="http://arxiv.org/abs/1110.1639">astro-ph/1110.1639</A>
+
+<LI>Muzic, K., <b>Scholz, A.</b>, Geers, V., Fissel, L., Jayawardhana, R.: <br>
+<i>Substellar Objects in Nearby Young Clusters (SONYC) III: Chamaeleon-I</i><br>
+Astrophysical Journal, 2011, 732, 86, 
+<A HREF="http://arxiv.org/abs/1103.0978">astro-ph/1103.0978</A>
+
+<LI>Geers, V., <b>Scholz, A.</b>, Jayawardhana, R., Lee, E., Lafreniere, D., Tamura, M.:<br>
+<I>Substellar Objects in Nearby Young Clusters (SONYC) II: The Brown Dwarf Population of Rho Ophiuchi</i><br>
+Astrophysical Journal, 2011, 726, 23,
+<A HREF="http://arxiv.org/abs/1010.5801">astro-ph/1010.5801</A>
+
+<li><b>Scholz, A.</b>, Geers, V., Jayawardhana, R., Fissel, L., Lee, E., Lafreniere, D., Tamura, M.:<br>
+<i>Substellar Objects in Nearby Young Clusters (SONYC): The bottom of the Initial Mass Function in NGC1333</i><br>
+Astrophysical Journal, 2009, 702, 805,
+<A HREF="http://arxiv.org/abs/0907.2243">astro-ph/0907.2243</A>
+</ol>
+
+TOYS - Time-domain Observations of Young Stars
+<ol>
+
+<li><b>Scholz, A.</b>, Froebrich, D., Wood, K.:<br>
+<i>A systematic survey for eruptive young stellar objects using mid-infrared photometry</i><br>
+Monthly Notices of the Royal Astronomical Society, 2013, 430, 2910
+<A HREF="http://arxiv.org/abs/1301.3152">astro-ph/1301.3152</A>
+
+<li><b>Scholz, A.</b>:<br>
+<i>The frequency of large variations in the near-infrared fluxes of T Tauri stars</i><br>
+Monthly Notices of the Royal Astronomical Society, 2012, 720, 1495, 
+<A HREF="http://arxiv.org/abs/1111.1940">astro-ph/1111.1940</A>
+
+<li><b>Scholz, A.</b>, Stelzer, B., Costigan, G., Barrado, D., Eisl&ouml;ffel, J., Lillo-Box, , J., Riviere-Marichalar, P.,
+Stoev, H.: <br>
+<i>Magnetic activity and accretion on FU Tau A: Clues from variability</i><br>
+Monthly Notices of the Royal Astronomical Society, 2012, 419, 1271,
+<A HREF="http://arxiv.org/abs/1109.3474">astro-ph/1109.3474</A>
+
+<LI>Caratti o Garatti, A., Garcia Lopez, R., <b>Scholz, A.</b>, Giannini, T., Eisl&ouml;ffel, J., Nisini, B.,
+Massi, F., Antoniucci, S., Ray, T. P.:<br>
+<i>The outburst of an embedded low-mass YSO in L1641</i><br>
+Astronomy & Astrophysics Letters, 2011, 526, 1,
+<A HREF="http://arxiv.org/abs/1012.0281">astro-ph/1012.0281</A>
+
+<li><b>Scholz, A.</b>, Xu, X., Jayawardhana, R., Wood, K., Eisl&ouml;ffel, J., Quinn, C.: <br>
+<i>Hot spots and a clumpy disk: Variability of brown dwarfs and stars in the young Sigma Ori cluster</i><br>
+Monthly Notices of the Royal Astronomical Society, 2009, 398, 873,  
+<A HREF="http://arxiv.org/abs/0907.0476">astro-ph/0907.0476</A>
+
+<li>Nguyen, D. C., <b>Scholz, A.</b>, van Kerkwijk, M. H., Jayawardhana, R., Brandeker, A.:<br>
+<i>How Variable is Accretion in Young Stars?</i><br>
+Astrophysical Journal Letters, 2009, 694, 153,
+<A HREF="http://arxiv.org/abs/0902.4235">astro-ph/0902.4235</A>
+
+<LI>Stelzer, B., <b>Scholz, A.</b>, Jayawardhana, R.:<br>
+<i>Emission Line Variability of the Accreting Young Brown Dwarf 2MASSW J1207334-393254: From Hours to Years</i><br>
+Astrophysical Journal, 2007, 671, 842
+<A HREF="http://arxiv.org/abs/0707.1754">astro-ph/0707.1754</A>
+
+<LI> <b>Scholz, A.</b>, Jayawardhana, R.:<BR>
+<I>Variable Accretion and Outflow in Young Brown Dwarfs</I><BR>
+Astrophysical Journal, 2006, 638, 1056,
+<A HREF="http://xxx.uni-augsburg.de/abs/astro-ph/0510629">astro-ph/0510629</A>
+
+<LI> <b>Scholz, A.</b>, Jayawardhana, R., Brandeker, A.:<BR>
+<I>Whims of an Accreting Young Brown Dwarf:
+Exploring Emission Line Variability of 2MASSW J1207334-393254</I><BR>
+Astrophysical Journal Letters, 2005, 629, 41, 
+<A HREF="http://xxx.uni-augsburg.de/abs/astro-ph/0507122">astro-ph/0507122</A>
+</ol>
+
+The Toronto Trilogy: Dusty disks around brown dwarfs
+<ol>
+
+<LI><b>Scholz, A.</b>, Jayawardhana, R.:<BR>
+<I>Dusty disks at the bottom of the Initial Mass Function</I><BR> 
+Astrophysical Journal Letters, 2008, 672, 49,
+<A HREF="http://arxiv.org/abs/0711.2510">astro-ph/0711.2510</A>
+
+<LI><b>Scholz, A.</b>, Jayawardhana, R., Wood, K., Meeus, G., Stelzer, B., Walker, Ch., O'Sullivan, M.:<br>
+<i>Evolution of brown dwarf disks: A Spitzer survey in Upper Scorpius</i><br>
+Astrophysical Journal, 2007, 660, 1517 
+<A HREF="http://xxx.uni-augsburg.de/abs/astro-ph/0701703">astro-ph/0701703</A>
+
+<LI><b>Scholz, A.</b>, Jayawardhana, R., Wood, K.:<BR>
+<I>Exploring brown dwarf disks: A 1.3 mm survey in Taurus</i><br>
+Astrophysical Journal, 2006, 645, 1498, 
+<A HREF="http://xxx.uni-augsburg.de/abs/astro-ph/0603619">astro-ph/0603619</A>
+</ol>
+
+PhD Series: Rotation and activity in very low mass objects
+<ol>
+<LI><b>Scholz, A.</b>, Irwin, J., Bouvier, J., Sipocz, B., Hodgkin, S., Eisl&ouml;ffel, J.: <br>
+<i>Rotation periods for very low mass stars in Praesepe</i><br>
+Monthly Notices of the Royal Astronomical Society, 2011, 413, 2595,
+<A HREF="http://arxiv.org/abs/1101.1967">astro-ph/1101.1967</A>
+
+<LI><b>Scholz, A.</b>, Eisl&ouml;ffel, J., Mundt, R.:<BR>
+<I>Long-term monitoring in IC4665: Fast rotation and weak variability in very low mass objects</I><BR> 
+Monthly Notices of the Royal Astronomical Society, 2009, 400, 1548,
+<A HREF="http://arxiv.org/abs/0908.2811">astro-ph/0908.2811</A>
+
+<LI><b>Scholz, A.</b>, Eisl&ouml;ffel, J.:<BR>
+<I>The first rotation periods in Praesepe</I><BR> 
+Monthly Notices of the Royal Astronomical Society, 2007, 381, 1638
+<A HREF="http://arxiv.org/abs/0708.2274">astro-ph/0708.2274</A>
+
+<LI> <b>Scholz, A.</b>, Eisl&ouml;ffel, J., Froebrich, D.:<BR>
+<I>Constraining the properties of spots on Pleiades very low mass stars</I><BR>
+Astronomy & Astrophysics, 2005, 438, 675,
+<A HREF="http://xxx.uni-augsburg.de/abs/astro-ph/0505567">astro-ph/0505567</A>
+
+<LI><b>Scholz, A.</b>, Eisl&ouml;ffel, J.:<BR>
+<I>Rotation and variability of very low mass objects near EpsilonOri</I><BR> 
+Astronomy & Astrophysics, 2005, 429, 1007,
+<A HREF="http://xxx.uni-augsburg.de/abs/astro-ph/0410101">astro-ph/0410101</A>
+
+<LI><b>Scholz, A.</b>, Eisl&ouml;ffel, J.:<BR>
+<I>Rotation periods for very low mass stars in the Pleiades</I><BR>
+Astronomy & Astrophysics, 2004, 421, 259,
+<A HREF="http://xxx.uni-augsburg.de/abs/astro-ph/0405022">astro-ph/0405022</A>
+
+<LI><b>Scholz, A.</b>, Eisl&ouml;ffel, J.:<BR>
+<I>Rotation and accretion of very low mass objects in the SigmaOri cluster</I><BR>
+Astronomy & Astrophysics, 2004, 419, 249,
+<A HREF="http://xxx.uni-augsburg.de/abs/astro-ph/0404014">astro-ph/0404014</A>
+</ol>
+
+Other papers on stellar rotation and activity
+<ol>
+<LI>Stassun, K. G., Kratter,  K., <b>Scholz, A.</b>, Dupuy, T.:<br>
+<i>An Empirical Correction for Activity Effects on the Temperatures, Radii, and Estimated Masses of Low-Mass Stars and Brown Dwarfs</i><br>
+Astrophysical Journal, 2012, 756, 47, <A HREF="http://arxiv.org/abs/1206.4930">astro-ph/1206.4930</A>
+
+<LI><b>Scholz, A.</b>, Coffey, J., Brandeker, A., Jayawardhana, R.:<br>
+<i>Rotation and activity of pre-main sequence stars</i><br>
+Astrophysical Journal, 2007, 662, 1254,
+<A HREF="http://arxiv.org/abs/0704.3266">astro-ph/0704.3266</A>
+
+<li>Collier Cameron, A., Davidson, V. A., Hebb, L., Skinner, G., Anderseon, D. R., Christian, D. J., Clarkson, W. I., 
+Enoch, B., Irwin, J., Joshi, Y., Haswell, C. A., Hellier, C., Horne, K. D., Kane, S. R., Lister, T. A., 
+Maxted, P. F. L., Norton, A. J., Parley, N., Pollacco, D., Ryans, R., <b>Scholz, A.</b>, Skillen, I., Smalley, B., 
+Street, R. A., West, R. G., Wilson, D. M., Wheatley, P. J.:<br>
+<i>The main-sequence rotation-colour relation in the Coma Berenices open cluster</i><br>
+Monthly Notices of the Royal Astronomical Society, 2009, 400, 451, 
+<A HREF="http://arxiv.org/abs/0908.0189">astro-ph/0908.0189</A>
+
+<li>Nguyen, D. C., Jayawardhana, R., van Kerkwijk, M., Brandeker, A., <b>Scholz, A.</b>, Damjanov, I.:<br>
+<i>Disk-Braking in Young Stars: Probing Rotation in Chamaeleon I and Taurus-Auriga</i><br>
+Astrophysical Journal, 2009, 695, 1648
+<A HREF="http://arxiv.org/abs/0902.0001">astro-ph/0902.0001</A>
+
+<LI> Herbst, W. H., Eisl&ouml;ffel, J., Mundt, R., <b>Scholz, A.</b>:<BR>
+<I>The Rotation of Young Low-Mass Stars and Brown Dwarfs</i><br>
+Refereed review for 'Protostars & Planets V', 297, 
+<A HREF="http://xxx.uni-augsburg.de/abs/astro-ph/0603673">astro-ph/0603673</A>
+
+<LI> Lamm, M. H., Bailer-Jones, C. A. L., Mundt, R., Herbst, W., <b>Scholz, A.</b>:<BR>
+<I>A Rotational and Variability Study of a Large Sample of PMS Stars in NGC2264</I><BR>
+Astronomy & Astrophysics, 2004, 417, 557,
+<A HREF="http://xxx.uni-augsburg.de/abs/astro-ph/0402188">astro-ph/0402188</A>
+</ol>
+
+Survey work
+<ol>
+
+<li>Stelzer, B., <b>Scholz, A.</b>: <br>
+<i>A Chandra and Spitzer census of the young star cluster in the reflection nebula NGC 7129</i><br>
+Astronomy & Astrophysics, 2009, 507, 227,
+<A HREF="http://arxiv.org/abs/0907.4252">astro-ph/0907.4252</A>
+
+<LI> Lopez Marti, B., Eisl&ouml;ffel, J., <b>Scholz, A.</b>, Mundt, R.:<BR>
+<I>The brown dwarf population in the Chamaeleon I cloud</I><BR>
+Astronomy & Astrophysics, 2004, 416, 555,
+<A HREF="http://xxx.uni-augsburg.de/abs/astro-ph/0312026">astro-ph/0312026</A>
+</ol>
+
+Young stars and their environment
+<ol>
+
+<li>Mohanty, S., Greaves, J., Mortlock, D., Pascucci, I., <b>Scholz, A.</b>, Thompson, M., Apai, D.,
+Lodato, G., Looper, D.:<br>
+<i>Protoplanetary Disk Masses from Stars to Brown Dwarfs</i><br>
+Astrophysical Journal, in press, <A HREF="http://arxiv.org/abs/1305.6896">astro-ph/1305.6896</A>
+
+<li>Stelzer, B., Alcala, J. M., <b>Scholz, A.</b>, Natta, A., Randich, S., Covino, E.:<br>
+<i>X-shooter spectroscopy of FU Tauri A</i><br>
+Astronomy & Astrophysics, 2013, 551, 106, <A HREF="http://arxiv.org/abs/1301.0410">astro-ph/1301.0410</A>
+
+<li>Ricci, L., Testi, L., Natta, A., <b>Scholz, A.</b>, de Gregorio Monsalvo, I.:<br>
+<i>ALMA Observations of Rho-Oph 102: Grain Growth and Molecular Gas in the Disk around a Young Brown Dwarf</i><br>
+Astrophysical Journal Letters, 2012, 761, 20,
+<A HREF="http://arxiv.org/abs/1211.6743">astro-ph/1211.6743</A>
+
+<LI>Stelzer, B., <b>Scholz, A.</b>, Argiroffi, C., Micela, G.: <BR>
+<i>The enigmatic young brown dwarf binary FU Tau: accretion and activity</i><BR>
+Monthly Notices of the Royal Astronomical Society, 2010, 408, 1095,
+<A HREF="http://arxiv.org/abs/1006.2717">astro-ph/1006.2717</A>
+
+<LI><b>Scholz, A.</b>, Wood, K., Wilner, D., Jayawardhana, R., Delorme, P., Caratti o Garatti, A., 
+Ivanov, V. D., Saviane, I., Whitney, B.:<BR>
+<I>A multiwavelength view of the protostellar binary IRAS04325+2402: a case for turbulent fragmentation</i><BR>
+Monthly Notices of the Royal Astronomical Society, 2010, 409, 1557,
+<A HREF="http://arxiv.org/abs/1007.3995">astro-ph/1007.3995</A>
+
+<LI><b>Scholz, A.</b>, Jayawardhana, R., Wood, K., Lafreniere, D., Schreyer, K., Doyon, R.:<BR>
+<I>IRAS04325+2402C: A very low mass object with an edge-on disk</I><BR> 
+Astrophysical Journal Letters, 2008, 681, 29,
+<A HREF="http://arxiv.org/abs/0806.2318">astro-ph/0806.2318</A>
+
+<LI>Jayawardhana, R., Coffey, J., <b>Scholz, A.</b>, Brandeker, A., van Kerkwijk, M.:<br>
+<I>Accretion Disks around Young Stars: Lifetimes, Disk Locking and Variability</i><BR>
+Astrophysical Journal, 2006, 648, 1206, 
+<A HREF="http://xxx.uni-augsburg.de/abs/astro-ph/0605601">astro-ph/0605601</A>
+
+<LI>Damjanov, I., Jayawardhana, R., <b>Scholz, A.</b>, Ahmic, M., Nguyen, D. C., Brandeker, A., van Kerkwijk, M. H.:<br>
+<i>A Comprehensive View of Circumstellar Disks in Chamaeleon I: Infrared Excess, Accretion Signatures and Binarity</i><br>
+Astrophysical Journal, 2007, 670, 1337,
+<A HREF="http://arxiv.org/abs/0708.0266">astro-ph/0708.0266</A>
+</ol>
+
+IC1396 and (kind of) related papers
+<ol>
+<LI><b>Scholz, A.</b>, Froebrich, D., Davis, C. J., Meusinger, H.:<BR>
+<I>A near-infrared variability study in the cloud IC1396W: low star-forming efficiency 
+and two new eclipsing binaries</i><BR>
+Monthly Notices of the Royal Astronomical Society, 2010, 406, 505,
+<A HREF="http://arxiv.org/abs/1003.2632">astro-ph/1003.2632</A>
+
+<LI>Froebrich, D., Meusinger, H., <b>Scholz, A.</b>:<BR>
+<I>NTT follow-up observations of star cluster candidates from the FSR catalogue</I><BR> 
+Monthly Notices of the Royal Astronomical Society, 2008, 390, 1598,
+<A HREF="http://arxiv.org/abs/0808.2159">astro-ph/0808.2159</A>
+
+<li>Froebrich, D., Meusinger, H., <b>Scholz, A.</b>: <br>
+<i>FSR1735 - a new globular cluster candidate in the inner Galaxy</i>, <br> 
+Monthly Notices of the Royal Astronomical Society, 2007, 377, 54
+<A HREF="http://xxx.uni-augsburg.de/abs/astro-ph/0703318">astro-ph/0703318</A>
+
+<LI>Froebrich, D., <b>Scholz, A.</b>, Raftery, C. L.:<BR>
+<I>A systematic survey for infrared star clusters with |b|<20deg using 2MASS</i><br>
+Monthly Notices of the Royal Astronomical Society, 2007, 374, 399,
+<A HREF="http://xxx.uni-augsburg.de/abs/astro-ph/0610146">astro-ph/0610146</A>
+
+<LI> Froebrich, D., Ray, T., Murphy, G., <b>Scholz, A.</b>: <BR>
+<I>A Galactic plane relative extinction map from 2MASS</I><BR>
+Astronomy & Astrophysics Letters, 2005, 432, 67,
+<A HREF="http://xxx.uni-augsburg.de/abs/astro-ph/0501654">astro-ph/0501654</A>
+
+<LI> Froebrich, D., <b>Scholz, A.</b>, Eisl&ouml;ffel, J., Murphy, G.: <BR>
+<I>Star formation in globules in IC1396</I><BR>
+Astronomy & Astrophysics, 2005, 432, 575,
+<A HREF="http://xxx.uni-augsburg.de/abs/astro-ph/0411706">astro-ph/0411706</A>
+
+<LI> Froebrich, D., <b>Scholz, A.</b>:<BR>
+<I>Young Stars and Outflows in the globule IC1396W</I><BR>
+Astronomy & Astrophysics, 2003, 407, 207,
+<A HREF="http://xxx.uni-augsburg.de/abs/astro-ph/0305370">astro-ph/0305370</A>
+</ol>
+
+TERAMOBILE
+<ol>
+<LI> Bourayou, R., Mejean, M., Kasparian, J., Rodriguez, M., Salmon, E., Yu, J., 
+Lehmann, H., Stecklum, B., Laux, U., Eisl&ouml;ffel, J., <b>Scholz, A.</b>, Hatzes, A. P., 
+Sauerbrei, R., W&ouml;ste, L., Wolf, J.-P.:<BR>
+<I>Extended characterization of cloud microphysics using white-light filaments</I><BR>
+Journal of the Optical Society of America B, 2005, 22, 2,
+(see the <a href="http://www.teramobile.org">TERAMOBILE</A> website)<BR>
+
+<LI> Rodriguez, M., Bourayou, R., Mejean, G., Kasparian, J., Yu, J., Salmon, E.,
+<B>Scholz, A.</B>, Stecklum, B., Eisl&ouml;ffel, J., Laux, U., Hatzes, A. P., 
+Sauerbrei, R., W&ouml;ste, L., Wolf, J.-P.:<BR>
+<I>Kilometer-range non-linear propagation of fs laser pulses</I><BR>
+Physical Reviews E, 2004, 69, 036607,
+(see the <a href="http://www.teramobile.org">TERAMOBILE</A> website)<BR>
+
+<LI> Mejean, G., Kasparian, J., Salmon, E., Yu, J., Wolf, J.-P., Bourayou, R., Sauerbrey, R., 
+Rodriguez, M., W&ouml;ste, L., Lehmann, H., Stecklum, B., Laux, U., Eisl&ouml;ffel, J., 
+<B>Scholz, A.</B>, Hatzes, A. P.:<BR>
+<I>Towards a supercontinuum-based infrared Lidar</I><BR>
+Applied Physics B, 2003, 77, 357,
+(see the <a href="http://www.teramobile.org">TERAMOBILE</A> website)<BR>
+</oL>
+
+Accidental papers
+<ol>
+<LI>Ahmic, M., Jayawardhana, R., Brandeker, A., <b>Scholz, A.</b>, van Kerkwijk, M., Delgado-Donate, E., Froebrich, D.: <br>
+<i>Multiplicity Among Young Brown Dwarfs and Very Low Mass Stars</i><br>
+Astrophysical Journal, 2007, 671, 2074,
+<A HREF="http://arxiv.org/abs/0708.3851">astro-ph/0708.3851</A>
+
+<LI> Herbst, W., Hamilton, C.H., Vrba, F.J., Ibrahimov, M.A., Bailer-Jones,
+C.A.L., Mundt, R., Lamm, M., Mazeh, T., Webster, Z.T., Haisch, K.E., 
+Williams, E.C., Rhodes, A.H., Balonek, T.J., <b>Scholz, A.</b>, Riffeser, A.:<BR>
+<I>Fine Structure in the Circumstellar Environment of a Young, Solar-like Star: 
+the Unique Eclipses of KH 15D</I><BR>
+Publications of the Astronomical Society of the Pacific, 2002, 114, 1167, 
+<A HREF="http://xxx.uni-augsburg.de/abs/astro-ph/0208203">astro-ph/0208203</A>
+
+<LI>Berger, E., Kulkarni, S. R., Fox, D. B., Soderberg, A. M., Harrison, F. A., et al. 
+(32 authors, including <b>Scholz, A.</b>):<br>
+<i>Afterglows, Redshifts, and Properties of Swift Gamma-Ray Bursts</i><br>
+Astrophysical Journal, 2005, 634, 501,
+<A HREF="http://xxx.uni-augsburg.de/abs/astro-ph/0505107">astro-ph/0505107</A>
+</ol>
+
+<H2>Thesis Work</H2>
+
+<OL>
+
+<LI> Dissertation: <I>Die Rotation sehr massearmer Objekte</I><BR> 
+University of Jena, 2004<BR>
+<A HREF="http://www.astro.utoronto.ca/~aleks/thesis_abs.html">Abstract</A>
+
+<LI> Diploma thesis: <I>Photometrische Variabilit&auml;t von Braunen Zwergen und sehr massearmen Sternen</I><BR> 
+University of W&uuml;rzburg, 2000<BR>
+</OL>
+
+<H2>Conference proceedings (almost complete)</H2>
+<OL>
+	
+<LI>Jayawardhana, R., Muzic, K., <b>Scholz, A.</b>, Geers, V., Tamura, M.:<br>
+<i>Substellar Objects in Nearby Young Clusters (SONYC): Latest Results</i><br>
+American Astronomical Society Meeting, 2011, 218, 121.02
+	
+<LI>Nguyen, D. C., Brandeker, A., Jayawardhana, R., van Kerkwijk, M. H., <b>Scholz, A.</b>:<br>
+<i>Multiplicity in Star Formation: Close Binaries in Chamaeleon I and Taurus-Auriga</i><br>
+Proceedings of 'Cool stars, stellar systems, and the Sun 15', 
+AIP Conference Proceedings, 2009, 1094, 848
+
+<LI>Seifahrt, A., Reiners, A., <b>Scholz, A.</b>, Basri, G.:<br>
+<i>Activity and rotation of low mass stars in young open clusters</i><br>
+Proceedings of 'Cool stars, stellar systems, and the Sun 15', 
+AIP Conference Proceedings, 2009, 1094, 373
+
+<LI>Reiners, A., <b>Scholz, A.</b>, Eisl&ouml;ffel, J., Hallinan, G., Berger, E., Browning, M., Irwin, J., 
+K&uuml;ker, M., Matt, S.: <br>
+<i>The rotation-magnetic field relation</i><br>
+Proceedings of 'Cool stars, stellar systems, and the Sun 15', 
+AIP Conference Proceedings, 2009, 1094, 250
+
+<LI><b>Scholz, A.</b>:<br>
+<i>Stellar spindown: From the ONC to the Sun</i><br>
+Proceedings of 'Cool stars, stellar systems, and the Sun 15', 
+AIP Conference Proceedings, 2009, 1094, 61
+
+<LI>Cuong Nguyen, D., <b>Scholz, A.</b>, Jayawardhana, R., Brandeker, A., van Kerkwijk, M. H.:<br>
+<i>How Variable is Accretion in Young Stars?</i><br>
+American Astronomical Society Meeting, 2009, 213, 318.02
+
+<LI><b>Scholz, A.</b>: <br>
+<i>Formation and Evolution of Brown Dwarfs</i><br>
+AG-Tagung 2008, Reviews in Modern Astronomy, 2008, 20, 357
+	
+<LI>Froebrich, D., Meusinger, H., <b>Scholz, A.</b>, Raftery, C. L., Davis, C. J.:<br>
+<i>A Systematic Search for Missing Milky Way Globular Clusters in the Zone of Avoidance</i><br>
+AG-Tagung 2007, Astronomische Nachrichten, 2007, 328, 701
+
+<LI>Eisl&ouml;ffel, J., <b>Scholz, A.</b>:<BR> 
+<i>The rotation of very low-mass stars and brown dwarfs</i><br>
+Proceedings of 'Star-Disk Interaction in Young Stars', 
+International Astronomical Union Symposium 243, 2007, 241
+
+<LI>Ahmic, M., Jayawardhana, R., Brandeker, A., <b>Scholz, A.</b>, van Kerkwijk, M. H., Delgado-Donate, E., 
+Froebrich, D.:<br> <i>Multiplicity Among Young Brown Dwarfs and Very Low Mass Stars</i><br>
+American Astronomical Society Meeting, 2007, 209, 4006
+	
+<LI>Coffey, J., Jayawardhana, R., <b>Scholz, A.</b>, Brandeker, A., van Kerkwijk, M. H.:<br>
+<i>Getting to Know the Sun's Young Neighbors: Disk Accretion, Activity and Rotation</i><br>
+American Astronomical Society Meeting, 2005, 207, 1011
+
+<LI><b>Scholz, A.</b>, Jayawardhana, R., Eisl&ouml;ffel, J., Froebrich, D.:<BR> 
+<I>Rotation and variability of young very low mass objects</I><BR>
+Proceedings of 'Ultralow-mass star formation and evolution', 
+Astronomische Nachrichten, 2005, 326, 895
+
+<LI>Eisl&ouml;ffel, J., <b>Scholz, A.</b>:<BR> 
+<I>Rotation and Disc Accretion in Very Low Mass Stars and Brown Dwarfs</I><BR>
+Proceedings of 'Volterra 2004', Mem. S.A.It., 2005, 76, 331
+
+<LI>Lopez Marti, B., Eisl&ouml;ffel, J., Mundt, R., <b>Scholz, A.</b>:<BR> 
+<I>New VLM members of southern star forming regions</I><BR>
+Proceedings of 'Volterra 2004', Mem. S.A.It., 2005, 76, 259
+
+<LI>Eisl&ouml;ffel, J., <b>Scholz, A.</b>:<BR> 
+<I>Rotational evolution of very low mass stars and Brown Dwarfs</I><BR>
+AG-Tagung 2004, Astronomische Nachrichten 325, Supplementary Issue 1, 5
+
+<LI>Eisl&ouml;ffel, J., Mohanty, S., <b>Scholz, A.</b>:<BR> 
+<I>Formation and evolution of very low mass stars and Brown Dwarfs</I><BR>
+Proceedings of 'Cool Stars, Stellar Systems, and the Sun 13', 2005, 560, 281
+
+<LI>Eisl&ouml;ffel, J., <b>Scholz, A.</b>:<BR> 
+<I>Rotational evolution of very low mass stars and Brown Dwarfs</I><BR>
+Proceedings of 'Cool Stars, Stellar Systems, and the Sun 13', 2005, 560, 207  
+
+<LI><b>Scholz, A.</b>, Eisl&ouml;ffel, J.:<BR> 
+<I>Rotation of young very low mass objects</I><BR>
+Proceedings of the ESO Workshop on 'High Resolution Infrared Spectroscopy in
+Astronomy', 2005, 493
+
+<LI><b>Scholz, A.</b>, Eisl&ouml;ffel, J.:<BR> <I>Rotation of young very low
+mass objects</I><BR>
+AG-Tagung 2003, Astronomische Nachrichten 324, Supplementary Issue 3, 34
+
+<LI>Eisl&ouml;ffel, J., <b>Scholz, A.</b>:<BR> <I>The formation and early evolution
+of very low mass objects</I><BR>
+AG-Tagung 2003, Astronomische Nachrichten 324, 2004, Supplementary Issue 3, 33
+
+<LI>Froebrich, D., <b>Scholz, A.</b>:<BR> <I>The enigmatic outflow alignments in small
+Globules - a Case Study of IC1396W</I><BR>
+AG-Tagung 2003, Astronomische Nachrichten 324, 2004, Supplementary Issue 3, 116
+
+<LI>Eisl&ouml;ffel, J., <b>Scholz, A.</b>, Lopez Marti, B.:<BR> <I>The formation and
+early evolution of very low mass objects</I><BR>
+Proceedings for JENAM 2003, Baltic Astronomy, 2004, 13, 491
+
+<LI>Froebrich, D., <b>Scholz, A.</b>:<BR> <I>The enigmatic outflow alignments in small
+Globules - a Case Study of IC1396W</I><BR>
+Proceedings for JENAM 2003, Baltic Astronomy, 2004, 13, 483
+
+<LI>Eisl&ouml;ffel, J., <b>Scholz, A.</b>:<BR> 
+<I>Rotation and Accretion of Brown Dwarfs in the SigmaOri Cluster</I><BR>
+AG-Tagung 2002, Astronomische Nachrichten 324, 2003, Supplementary Issue 2, 7
+
+<LI>Woitas, J., <b>Scholz, A.</b>, Eisl&ouml;ffel, J.:<BR> <I>A Survey For Low-mass Members
+of the Taurus-Auriga Association</I><BR>
+AG-Tagung 2002, Astronomische Nachrichten 324, 2003, Supplementary Issue 2, 63
+
+<LI>Hamilton, C.H., Herbst, W., Vrba, F.J., Ibrahimov, M.A., Bailer-Jones,
+C.A.L., Mundt, R., Lamm, M., Mazeh, T., Webster, Z.T., Haisch, K.E., 
+Williams, E.C., Rhodes, A.H., Balonek, T.J., <b>Scholz, A.</b>, Riffeser, A.:<BR> 
+<I>KH15D: Detection of Significant Structure in the Circumstellar Disk of a 
+Pre-Main Sequence Star</I><BR>
+AG-Tagung 2002, Astronomische Nachrichten 324, 2003, Supplementary Issue 2, 9
+
+<LI> Hamilton, C. M., Herbst, W., Rhodes, A., Bailer-Jones, C. A. L., Mundt, R., Vrba, F. J., 
+Mazeh, T., von Hippel, T., Crowe, R., Ibrimahov, M., Haisch, K., Webster, Z., <b>Scholz, A.</b>:<BR>
+<I>Detection of Significant Structure in the Circumstellar Disk of a Pre-Main Sequence Star</I><BR>
+American Astronomical Society Meeting, 2002, 200, 1107
+
+<LI>Eisl&ouml;ffel, J., <b>Scholz, A.</b>:<BR> 
+<i>Variability and Rotation in Low Mass Stars and Brown Dwarfs</i><br>
+Proceedings of 'The Origin of Stars and Planets: The VLT View:', 2002, 219
+
+<LI> <b>Scholz, A.</b>, Eisl&ouml;ffel, J.:<BR> 
+<I>Rotation and Atmospheres of Brown Dwarfs</I><BR>
+Astron. Ges. Abstract Ser., 2001, 18, P28
+
+<LI> Lamm, M., Mundt, R., Bailer-Jones, C.A.L., Herbst, W., <b>Scholz, A.</b>:<BR> 
+<I>Variability and Rotation of Pre-Main Sequence Stars in NGC2264</I><BR>
+Astron. Ges. Abstract Ser., 2001, 18, P20
+
+<LI> <b>Scholz, A.</b>, Eisl&ouml;ffel, J., Mundt, R.:<BR> 
+<I>Periodic Variability of Very Low Mass Stars and Brown Dwarfs.</I><BR>
+Astron. Ges. Abstract Ser., 2000, 17, A05
+
+</OL>
+	
+</p>
+
+</div>
+</div>
+<div id="footer">
+&copy; 2008 Aleks Scholz | <a href="http://validator.w3.org/check?uri=referer">XHTML 1.1</a> | <a href="http://jigsaw.w3.org/css-validator/check/referer">CSS</a> | <a href="http://www.dcarter.co.uk">design by dcarter</a>
+</div>
+</div>
+</body>
+</html>

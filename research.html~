@@ -1,0 +1,112 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+
+<head>
+  <title>more questions than answers</title>
+  <meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+
+  <!-- **** Layout Stylesheet **** -->
+  <link rel="stylesheet" type="text/css" href="style/style104_left.css" />
+
+  <!-- **** Colour Scheme Stylesheet **** -->
+  <link rel="stylesheet" type="text/css" href="style/colour2.css" />
+
+</head>
+
+<body>
+  <div id="main">
+    <div id="links">
+      <!-- **** INSERT LINKS HERE **** -->
+    </div>
+    <div id="logo"><h1>more questions than answers</h1></div>
+    <div id="content">
+      <div id="column1">
+        <div id="menu">
+          <h1>navigate</h1>
+          <ul>
+            <li><a href="index.html">home</a></li>
+            <li><a id="selected" href="research.html">research</a></li>
+            <li><a href="pub.html">papers</a></li>
+            <li><a href="teaching.html">teaching</a></li>
+	    <li><a href="books.html">writing</a></li>
+	    <li><a href="contact.html">contact</a></li>
+            <li><a href="links.html">bookmarks</a></li>
+	    <li><a href="sonyc.html">SONYC</a></li>
+	    <li><a href="http://www.dias.ie">DIAS</a></li>
+          </ul>
+        </div>
+        <div class="sidebaritem">
+          <h1>contact</h1>
+          <!-- **** INSERT OTHER INFORMATION HERE **** -->
+          <p>
+            Aleks Scholz<br>
+	    aleks@cp.dias.ie<br>
+          </p>
+        </div>
+      </div>
+      <div id="column2">
+        <h1>research</h1>
+        <!-- **** INSERT PAGE CONTENT HERE **** -->
+
+	 <h3>Press releases</h3>
+	 
+	 <ul>
+	 <li>30 November 2012:
+	 <a href="http://www.eso.org/public/news/eso1248/">Even Brown Dwarfs May Grow Rocky Planets</a><br>
+	 <li>18 October 2011:
+	 <a href="http://www.naoj.org/Pressrelease/2011/10/11/index.html">"Failed Stars" Galore</a><br>	 
+	 <li>20 November 2007:
+	 <a href="http://www.st-andrews.ac.uk/news/archive/2007/Title,17601,en.html">How to form a miniature solar system</a><br>       
+	 <li>13 March 2007:
+	 <a href="http://www.eso.org/public/outreach/press-rel/pr-2007/pr-12-07.html">New globular cluster in our galaxy</a><br>
+	 </ul>
+	
+	
+	<h3>Group members</h3>
+	
+	<ul>
+	<li>PhD student Grainne Costigan (2009-): thesis project 'Accretion variability in young 
+	stellar objects' (Lindsey scholarship, co-supervised by Jorick Vink / Armagh Observatory),
+	currently on an ESO studentship in Garching/Germany</li>
+	
+	<li>PhD student Paul Dawson (2010-): thesis project 'Young brown dwarfs and their environment'
+	(funded by a grant from the Science Foundation Ireland)</li>
+	
+	<li>PhD student Donna Lee-Rodgers (2012-): thesis project 'Protoplanetary disks'
+	</li>
+	</ul>
+	
+	
+        <h3>Research topics</h3>
+	
+	<ul>
+        <li>Formation of stars, brown dwarfs, and planets</li>
+        <li>The infancy of stars: accretion, disks, and outflows</li>
+        <li>Angular momentum as a fundamental property of stars</li>
+        <li>Stellar and substellar atmospheres: spots, clouds, flares</li>
+        <li>Magnetic activity, disks, and their influence on stellar rotation</li>
+        <li>The inventory of open clusters and star forming regions</li>
+        <li>Variability as a tool to study stellar properties</li>
+	<li>History and philosophy of astronomy</li>
+        </ul>
+	
+       see list of <a href="pub.html">publications</a><br>
+       
+	
+	
+        <h3>Some sort of research</h3>
+
+        <ul>
+        <li>Co-Founder of the <a href="http://weti-institute.org">WETI Institute</a></li>
+        </ul>	
+        
+	
+	
+      </div>
+    </div>
+    <div id="footer">
+      &copy; 2008 Aleks Scholz | <a href="http://validator.w3.org/check?uri=referer">XHTML 1.1</a> | <a href="http://jigsaw.w3.org/css-validator/check/referer">CSS</a> | <a href="http://www.dcarter.co.uk">design by dcarter</a>
+    </div>
+  </div>
+</body>
+</html>

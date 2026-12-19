@@ -1,0 +1,44 @@
+      <div id="column1">
+        <div id="menu">
+          <h1>navigate</h1>
+          <ul>
+            <li><a id="selected" href="index.html">home</a></li>
+            <li><a href="research.html">research</a></li>
+            <li><a href="pub.html">publications</a></li>
+            <li><a href="teaching.html">teaching</a></li>
+	    <li><a href="contact.html">contact</a></li>
+            <li><a href="links.html">bookmarks</a></li>
+          </ul>
+        </div>
+        <div class="sidebaritem">
+          <h1>news</h1>
+          <!-- **** INSERT NEWS ITEMS HERE **** -->
+          <h2>20 November 2007</h2>
+          <p>How to form a miniature solar system:
+	  <a href="http://www.st-andrews.ac.uk/news/Title,17601,en.html">Press Release</a></p>
+          <h2>13 March 2007</h2>
+          <p>New globular cluster in our galaxy:
+	  <a href="http://www.eso.org/public/outreach/press-rel/pr-2007/pr-12-07.html">ESO Science Release</a></p>
+        </div>
+        <div id="addlinks">
+          <h1>links</h1>
+          <!-- **** INSERT ADDITIONAL LINKS HERE **** -->
+          <ul>
+	    <li><a href="http://star-www.st-and.ac.uk/astronomy/">St. Andrews</a></li>
+	    <li><a href="http://www.riesenmaschine.de">Riesenmaschine</a></li>
+	    <li><a href="http://lesemaschine.de/index.html?kat=Aleks_Scholz_liest:_The_Road_to_Reality_(Roger_Penrose)">Lesemaschine</a></li>
+            <li><a href="http://adsabs.harvard.edu/abstract_service.html">ADS</a></li>
+            <li><a href="http://www.arxiv.org">astro-ph</a></li>
+	    <li><a href="http://dict.leo.org">Dict LEO</a></li>
+          </ul>
+        </div>
+        <div class="sidebaritem">
+          <h1>contact</h1>
+          <!-- **** INSERT OTHER INFORMATION HERE **** -->
+          <p>
+            Aleks Scholz<br>
+	    as110@st-andrews.ac.uk<br>
+	    +44-1334-16-4666<br>
+          </p>
+        </div>
+      </div>

@@ -1,0 +1,77 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+
+<head>
+  <title>more questions than answers</title>
+  <meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+
+  <!-- **** Layout Stylesheet **** -->
+  <link rel="stylesheet" type="text/css" href="style/style104_left.css" />
+
+  <!-- **** Colour Scheme Stylesheet **** -->
+  <link rel="stylesheet" type="text/css" href="style/colour2.css" />
+
+</head>
+
+<body>
+  <div id="main">
+    <div id="links">
+      <!-- **** INSERT LINKS HERE **** -->
+    </div>
+    <div id="logo"><h1>more questions than answers</h1></div>
+    <div id="content">
+      <div id="column1">
+        <div id="menu">
+          <h1>navigate</h1>
+          <ul>
+            <li><a href="index.html">home</a></li>
+            <li><a href="research.html">research</a></li>
+            <li><a href="pub.html">papers</a></li>
+            <li><a href="teaching.html">teaching</a></li>
+	    <li><a href="books.html">writing</a></li>
+	    <li><a id="selected" href="contact.html">contact</a></li>
+            <li><a href="links.html">bookmarks</a></li>
+	    <li><a href="sonyc.html">SONYC</a></li>
+          </ul>
+        </div>
+        <div class="sidebaritem">
+          <h1>contact</h1>
+          <!-- **** INSERT OTHER INFORMATION HERE **** -->
+          <p>
+            Aleks Scholz<br>
+	    as110 at<br> st-andrews.ac.uk<br>
+          </p>
+        </div>
+      </div>
+      <div id="column2">
+        <h1>contact</h1>
+        <!-- **** INSERT PAGE CONTENT HERE **** -->
+        Aleks Scholz<BR>
+        Observatory Director, University of St Andrews<br><br>
+        <B>email:</B>
+        <A HREF="mailto:as110@st-andrews.ac.uk">as110@st-andrews.ac.uk</A><BR>  
+        <BR>
+        <B>phone: </B> <br>
+        office +44-1334-46-1668<br>
+	mobile +353-086-1266608<br>
+        <BR>
+        <B>postal address:</B> <BR>
+        <BR>
+        School of Physics and Astronomy<BR>
+        University of St Andrews<br>
+        Room 331<br>
+        North Haugh<BR>
+        St Andrews<br>
+        Fife, KY16 9SS, United Kingdom<BR>
+        <br>
+	<image src="portrait.jpg" width=40%>
+	
+	
+      </div>
+    </div>
+    <div id="footer">
+      &copy; 2009 Aleks Scholz | <a href="http://validator.w3.org/check?uri=referer">XHTML 1.1</a> | <a href="http://jigsaw.w3.org/css-validator/check/referer">CSS</a> | <a href="http://www.dcarter.co.uk">design by dcarter</a>
+    </div>
+  </div>
+</body>
+</html>
